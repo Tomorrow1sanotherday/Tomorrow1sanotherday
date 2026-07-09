@@ -5,15 +5,15 @@
 
 <!-- ===== 打字机动画（主题自适应：深色→青色 / 浅色→深蓝）===== -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=64FFDA&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=FFFFFF&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" />
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=112240&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=64FFDA&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=FFFFFF&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" alt="typing" />
 </picture>
 
 <br />
 
 <!-- ===== 瓦力 WALL·E 动图 ===== -->
-<img height="170" src="https://media.giphy.com/media/100vFgeEHfvd0Q/giphy.gif" alt="WALL-E" />
+<img height="170" src="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/main/assets/walle.gif" alt="WALL-E" />
 
 </div>
 
