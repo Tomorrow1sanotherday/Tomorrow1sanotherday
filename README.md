@@ -13,7 +13,7 @@
 <br />
 
 <!-- ===== 瓦力 WALL·E 动图 ===== -->
-<img height="170" src="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/main/assets/walle.gif" alt="WALL-E" />
+<img height="170" src="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/main/assets/walle-eve.gif" alt="WALL-E and EVE" />
 
 </div>
 
