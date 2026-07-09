@@ -1,43 +1,59 @@
+<!-- ===== 顶部深色横幅 ===== -->
 <div align="center">
 
-<!-- ===== 打字机动画 · 终端风 ===== -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3200&pause=900&color=64FFDA&center=true&vCenter=true&width=560&height=60&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" alt="typing" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a192f,100:112240&height=200&section=header&text=Tomorrow&fontColor=64ffda&fontSize=52&desc=Tomorrow%20is%20another%20day&descSize=18&descAlignY=64&animation=fadeIn" alt="banner" />
+
+<!-- ===== 打字机动画（主题自适应：深色→青色 / 浅色→深蓝）===== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=64FFDA&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=112240&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=64FFDA&center=true&vCenter=true&width=560&height=55&lines=%3E+whoami;%3E+Tomorrow_;%3E+Tomorrow+is+another+day+%E2%9C%A8" alt="typing" />
+</picture>
+
+<br />
+
+<!-- ===== 瓦力 WALL·E 动图 ===== -->
+<img height="170" src="https://media.giphy.com/media/100vFgeEHfvd0Q/giphy.gif" alt="WALL-E" />
 
 </div>
 
 <!-- ===== 技能徽章墙 ===== -->
-## &gt; tech_stack
+<h3 align="center">🛠️ &nbsp;&gt; tech_stack</h3>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,git,docker,linux&theme=dark" alt="skills" />
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,git,docker,linux&perline=8&theme=dark" alt="skills" />
 
 </div>
-
-<!-- ===== GitHub 统计卡 ===== -->
-## &gt; stats
-
-<div align="center">
-
-<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tomorrow1sanotherday&theme=nord_dark" alt="profile summary" />
-<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=Tomorrow1sanotherday&theme=react&hide_border=true&background=0a192f&ring=64ffda&fire=64ffda&currStreakLabel=64ffda" alt="streak" />
 
 <br />
 
-<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tomorrow1sanotherday&theme=nord_dark" alt="top languages" />
-
-</div>
-
-<!-- ===== 贡献活动折线图 ===== -->
-## &gt; activity
+<!-- ===== GitHub 统计 ===== -->
+<h3 align="center">📊 &nbsp;&gt; stats</h3>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tomorrow1sanotherday&theme=react-dark&hide_border=true" alt="activity graph" />
+<img height="176" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tomorrow1sanotherday&theme=nord_dark" alt="profile summary" />
+<img height="176" src="https://github-readme-streak-stats.herokuapp.com/?user=Tomorrow1sanotherday&theme=react&hide_border=true&background=0a192f&ring=64ffda&fire=64ffda&currStreakLabel=64ffda" alt="streak" />
+
+<br />
+
+<img height="176" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tomorrow1sanotherday&theme=nord_dark" alt="top languages" />
 
 </div>
 
-<!-- ===== 底部链接 ===== -->
+<br />
+
+<!-- ===== 贡献活动折线图 ===== -->
+<h3 align="center">📈 &nbsp;&gt; activity</h3>
+
+<div align="center">
+
+<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tomorrow1sanotherday&theme=react-dark&hide_border=true&bg_color=0a192f&color=64ffda&line=64ffda&point=ffffff&area=true&area_color=112240" alt="activity graph" />
+
+</div>
+
+<!-- ===== 底部链接 + 收尾波浪 ===== -->
 <div align="center">
 
 <br />
@@ -46,5 +62,7 @@
   <img src="https://img.shields.io/badge/Homepage-0a192f?style=for-the-badge&logo=githubpages&logoColor=64ffda" alt="homepage" />
 </a>
 <img src="https://komarev.com/ghpvc/?username=Tomorrow1sanotherday&style=for-the-badge&color=64ffda&label=PROFILE+VIEWS" alt="profile views" />
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:112240,100:0a192f&height=120&section=footer" alt="footer" />
 
 </div>
