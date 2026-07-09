@@ -19,12 +19,21 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Tomorrow1sanotherday&show_icons=true&theme=react&hide_border=true&bg_color=0a192f&title_color=64ffda&icon_color=64ffda&count_private=true" alt="stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Tomorrow1sanotherday&theme=react&hide_border=true&background=0a192f&ring=64ffda&fire=64ffda&currStreakLabel=64ffda" alt="streak" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tomorrow1sanotherday&theme=nord_dark" alt="profile summary" />
+<img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=Tomorrow1sanotherday&theme=react&hide_border=true&background=0a192f&ring=64ffda&fire=64ffda&currStreakLabel=64ffda" alt="streak" />
 
 <br />
 
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tomorrow1sanotherday&layout=compact&theme=react&hide_border=true&bg_color=0a192f&title_color=64ffda" alt="top langs" />
+<img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Tomorrow1sanotherday&theme=nord_dark" alt="top languages" />
+
+</div>
+
+<!-- ===== 贡献活动折线图 ===== -->
+## &gt; activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tomorrow1sanotherday&theme=react-dark&hide_border=true" alt="activity graph" />
 
 </div>
 
