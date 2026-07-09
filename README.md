@@ -37,15 +37,6 @@
 
 </div>
 
-<!-- ===== 奖杯墙 ===== -->
-## &gt; trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Tomorrow1sanotherday&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=4&margin-h=4" alt="trophies" />
-
-</div>
-
 <!-- ===== 贪吃蛇贡献动画（由 .github/workflows/snake.yml 自动生成） ===== -->
 ## &gt; contribution_snake
 
