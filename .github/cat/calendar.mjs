@@ -97,14 +97,37 @@ stops.push({s:length,size})
 const back = Math.max(...stops.map(p=>lead+p.size-p.s))
 const prefix = route.filter(p=>p.s > length-back-24).slice(0,-1).map(p=>({...p,s:p.s-length}))
 const path = [...prefix,...route]
-const offset = -path[0].s
-const trail = path.map(p=>p.x+','+p.y).join(' ')
 const percent = s => Math.round(100000*Math.max(0,s)/length)/1000+'%'
 const speed = 164
 const clock = round(length/speed)+'s linear infinite'
 const colors = ['#ff6578','#ffad3f','#fff799','#66f1c1','#59c8ff']
-const dash = (s,size) => `stroke-dasharray:${round(size)}px 10000px;stroke-dashoffset:${round(size+lead-offset-s)}px`
-const growth = stops.map(({s,size})=>`${percent(s)}{${dash(s,size)}}`).join('')
+
+// Safari can drop long animated dashed strokes when the SVG is an image.
+// Draw short solid sections instead. The cat reveals each section once,
+// while the star can pass it in either direction during a growth spurt.
+const still = route[51].s
+const rear = stops.map(({s,size})=>({s,edge:s-size}))
+let trail = '', growth = ''
+for (let i=0; i<path.length-1; i+=2) {
+  const part = path.slice(i,i+3)
+  const at = (part[0].s + part.at(-1).s)/2 + lead
+  if (at>length) break
+  const frames = new Map()
+  const show = (s,on) => frames.set(percent(s),Number(on))
+  show(0,at<=0 && at>=-short)
+  if (at>0) show(at,true)
+  for (let k=1; k<rear.length; k++) {
+    const a = rear[k-1], b = rear[k]
+    if ((a.edge<=at)===(b.edge<=at)) continue
+    const u = (at-a.edge)/(b.edge-a.edge)
+    show(a.s+(b.s-a.s)*u,b.edge<=at)
+  }
+  const keys = [...frames].map(([time,on])=>`${time}{opacity:${on}}`).join('')
+  growth += `@keyframes band${i}{${keys}}\n`
+  const points = part.map(p=>p.x+','+p.y).join(' ')
+  const visible = Number(at<=still && at>=still-176)
+  trail += `<path d="M${points}" opacity="${visible}" style="animation:band${i} ${clock};animation-timing-function:step-end"/>`
+}
 
 // Locate the star on the same curve as the trailing edge, including the
 // brief backward motion when a new segment is added.
@@ -145,9 +168,7 @@ function calendar(night) {
 
 function render(night) {
   const {tiles,pops,css} = calendar(night)
-  // Animate strokes directly so the browser needn't propagate animated
-  // dash lengths through a group into referenced SVG instances.
-  const ribbon = colors.map((col,i)=>`<polyline class="trail" points="${trail}" transform="translate(0 ${(i-2)*4.25})" stroke="${col}"/>`).join('')
+  const ribbon = colors.map((col,i)=>`<use xlink:href="#trail" y="${(i-2)*4.25}" stroke="${col}"/>`).join('')
   const sparks = Array.from({length:22},(_,i)=>`<g transform="translate(${(173*i+67)%1200} ${i%2?20+(i*11)%31:203+(i*7)%40})"><use xlink:href="#star" style="animation:glint 2.4s ${-i*.19}s ease-in-out infinite"/></g>`).join('')
   const petals = Array.from({length:21},(_,i)=>`<g transform="translate(${(i*173+52)%1240} 0)"><path fill="#ffd9ac" d="M0 0h6v2H0zM-2 2h5v2h-5z" style="animation:drift ${11+i%9}s ${-i*3.17}s linear infinite"/></g>`).join('')
   return `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="254" viewBox="0 0 1200 254" role="img">
@@ -155,6 +176,7 @@ function render(night) {
   <desc>A pixel cat picks up GitHub contribution squares, growing its rainbow trail by one segment per active day.</desc>
   <defs>
     <clipPath id="frame"><rect width="1200" height="254" rx="18"/></clipPath>
+    <g id="trail">${trail}</g>
     <rect id="empty" width="14" height="14" x="-7" y="-7" rx="1.5" fill="${night?'#2e153c':'#4d274e'}" opacity=".29"/>
     <g id="candy"><rect x="-7" y="-6" width="14" height="14" rx="1" fill="#802e59"/><rect x="-7" y="-7" width="14" height="12" rx="1"/><path fill="#fff3bb" d="M-5 -5h4v2h-2v2h-2Z"/></g>
     <path id="gem" d="M0 -6L2 -2L5 -1L2 1L0 4L-2 1L-5 -1L-2 -2Z" fill="#ff9356"/>
@@ -164,7 +186,7 @@ function render(night) {
   <style>
     @keyframes fly{${move}}
     @keyframes turn{0%{transform:scaleX(1)}${facing}100%{transform:scaleX(1)}}
-    @keyframes grow{${growth}}
+    ${growth}
     @keyframes tip{${tip}}
     @keyframes reset{0%,100%{opacity:0}1%,98%{opacity:1}}
     @keyframes glint{0%,100%{opacity:.12}50%{opacity:1}}
@@ -180,19 +202,18 @@ function render(night) {
     .opposite{animation-delay:-.11s}
     .wag{transform-origin:-13px -2px;animation:wag .78s ease-in-out infinite}
     .blink{animation:blink 3.8s linear infinite}
-    .trail{${dash(0,short)};animation:grow ${clock}}
     .rainbow{animation:reset ${clock}}
     .tip{animation:tip ${clock}}
     ${css}
-    @media(prefers-reduced-motion:reduce){*{animation:none!important}.flight{transform:translate(354px,80px)}.trail{${dash(route[51].s,176)}}.tip{${tipPosition(route[51].s-lead-176)}}}
+    @media(prefers-reduced-motion:reduce){*{animation:none!important}.flight{transform:translate(354px,80px)}.tip{${tipPosition(still-lead-176)}}}
   </style>
   <g clip-path="url(#frame)">
     ${sunset(night)}
     ${sparks}${petals}
     ${tiles}
     <g class="rainbow">
-      <g fill="none" stroke-linejoin="round" stroke-width="4.9">
-        <polyline class="trail" points="${trail}" stroke="#ffc16f" stroke-width="16"/>${ribbon}
+      <g fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4.9">
+        <use xlink:href="#trail" stroke="#ffc16f" stroke-width="16"/>${ribbon}
       </g>
       <g class="tip" shape-rendering="crispEdges">
         <path fill="#712d55" d="M-3-15h6v6h3v3h3v3h6v6H9v3H6v3H3v6h-6V9h-3V6h-3V3h-6v-6h6v-3h3v-3h3Z"/>
