@@ -51,6 +51,15 @@
 
 <img width="92%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tomorrow1sanotherday&theme=react-dark&hide_border=true&bg_color=0a192f&color=64ffda&line=64ffda&point=ffffff&area=true&area_color=112240" alt="activity graph" />
 
+<br /><br />
+
+<!-- ===== 贡献日历贪吃蛇 ===== -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/snake.svg" />
+  <img width="92%" alt="Snake eating the squares of my GitHub contribution calendar" src="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/snake.svg" />
+</picture>
+
 </div>
 
 <!-- ===== 底部链接 + 收尾波浪 ===== -->
