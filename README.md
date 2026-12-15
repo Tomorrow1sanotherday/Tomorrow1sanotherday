@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<img width="92%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tomorrow1sanotherday&theme=react-dark&hide_border=true&bg_color=0a192f&color=64ffda&line=64ffda&point=ffffff&area=true&area_color=112240" alt="activity graph" />
+<img width="92%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Tomorrow1sanotherday&theme=react-dark&hide_border=true&bg_color=0a192f&color=64ffda&line=64ffda&point=ffffff&area=true&area_color=112240" alt="activity graph" />
 
 </div>
 
