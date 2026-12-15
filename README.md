@@ -53,11 +53,11 @@
 
 <br /><br />
 
-<!-- ===== 贡献日历贪吃蛇 ===== -->
+<!-- ===== 落日橘猫贡献日历 ===== -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/snake.svg" />
-  <img width="92%" alt="Snake eating the squares of my GitHub contribution calendar" src="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/sunset-cat-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/sunset-cat.svg" />
+  <img width="92%" alt="An orange cat grows a rainbow trail with each active day on my GitHub calendar" src="https://raw.githubusercontent.com/Tomorrow1sanotherday/Tomorrow1sanotherday/snake/sunset-cat.svg" />
 </picture>
 
 </div>
